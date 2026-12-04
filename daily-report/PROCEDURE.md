@@ -64,7 +64,10 @@ Tab `Title Tests` (renamed from Sheet1 on 9 Nov). Columns: A `Day - dd/mm/yy AM|
 
 Tab `Hero Tests` (from Tue 10 Nov). Columns: A `Date` as `Day - dd/mm/yy AM|PM`, B `Hero` = the winning hero version, described in plain words from its hero block (headline / image alt text, e.g. "Hero B – scratch card: 'Up to 44% off + FREE diffuser'"), C `CTR` = the winner's click rate (unique clicks ÷ delivered, 2 dp, no % sign). **Winner = Hero Test A vs Hero Test B on CTR** (Mia, 9 Nov). One row per send that has a hero test. Verify the write.
 
-## 5. Daily write-up – Notion
+## 5. Daily write-up – Notion (STOPPED 4 Dec 2026)
+
+**Mia, 4 Dec: "you can stop doing these now".** No more daily pages under "Daily Campaign Email Analysis - Claude" and no
+reorder of that page. The gamified heroes performance log (below) carries on. The notes below are kept for reference only.
 
 Parent page: "Daily Campaign Email Analysis - Claude" (id `3fee99564794806886bff03d2cd79ea7`).
 One child page per day, titled `<Weekday dd Month yyyy> – Email performance`, icon 📧, newest at the top
