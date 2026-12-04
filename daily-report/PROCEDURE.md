@@ -67,7 +67,7 @@ Tab `Hero Tests` (from Tue 10 Nov). Columns: A `Date` as `Day - dd/mm/yy AM|PM`,
 ## 5. Daily write-up – Notion (STOPPED 4 Dec 2026)
 
 **Mia, 4 Dec: "you can stop doing these now".** No more daily pages under "Daily Campaign Email Analysis - Claude" and no
-reorder of that page. The gamified heroes performance log (below) carries on. The notes below are kept for reference only.
+reorder of that page. (The gamified heroes performance log was stopped the same day.) The notes below are kept for reference only.
 
 Parent page: "Daily Campaign Email Analysis - Claude" (id `3fee99564794806886bff03d2cd79ea7`).
 One child page per day, titled `<Weekday dd Month yyyy> – Email performance`, icon 📧, newest at the top
@@ -188,7 +188,9 @@ Mia, 11 Nov: "We are running web popup tests on the evening emails, 50% get the 
   email HTML (most-used href in each) and set them with `updateCells` + `textFormatRuns` `link.uri`; check `hyperlink` on read-back.
 - Notion: add "Popup test (winner on unique conversion rate)" after the hero tests section.
 
-## Gamified heroes performance log – Notion (from 12 Nov 2026 run)
+## Gamified heroes performance log – Notion (from 12 Nov 2026 run – STOPPED 4 Dec 2026)
+
+**Mia, 4 Dec: "you can stop the gamified log now too".** Add no more rows. The notes below are kept for reference only.
 
 Mia, 11 Nov: fill in the table at the bottom of "🎁 Gamified Heroes & Matching Pop-ups" (page 415e995647948180af30ca580101b2bc)
 each morning. It's the **Performance log** table: Send date | Mechanic | Skin | Segment | Prize | Open rate | CTR | Pop-up conversion | Revenue.
