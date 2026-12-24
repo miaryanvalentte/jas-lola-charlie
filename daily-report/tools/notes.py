@@ -15,8 +15,9 @@ for d,(x0,ytop) in DAY.items():
   for send in ['AM','PM','Evening']:
     name=f'{send}_Email_{d}_{MONTH.get(d,"10")}_26'
     if name not in links:  # e.g. 'Evening_Email_Thu_17_12_26'
-      alt=[k for k in links if k.startswith(send+'_Email_') and k.endswith(f'{d}_{MONTH.get(d,"10")}_26') and 'Test' not in k]
+      alt=[k for k in links if k.startswith(send+'_Email_') and k.endswith((f'{d}_{MONTH.get(d,"10")}_26',f'{d}_{MONTH.get(d,"10")}_26_A')) and 'Test' not in k]
       if alt: name=alt[0]
+    if name not in links: continue
     ls=links[name]; tot=sum(l['v'] for l in ls)
     boxes={b['aid']:b for b in json.load(open(f'{S}/d{d}/out/{name}.boxes.json'))['boxes']}
     items=[]
