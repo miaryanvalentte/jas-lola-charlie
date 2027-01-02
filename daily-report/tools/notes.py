@@ -6,6 +6,7 @@ DAY={'26':(-7400,4757),'27':(-5280,4757),'28':(-3160,4757),'29':(-1040,4757),'31
 MONTH={'07':'12','08':'12','09':'12','10':'12','11':'12','12':'12','13':'12','14':'12','15':'12','16':'12','17':'12','18':'12','19':'12','20':'12','21':'12','22':'12','23':'12','24':'11','25':'11','26':'12','27':'12','28':'11','29':'11','30':'11','01':'12','02':'12','03':'12','04':'12','05':'12','06':'12'}  # day -> month, default October
 DAY.update({'28':(-7400,28727),'29':(-5280,28727),'30':(-3160,28727),'31':(-1040,28727),'01':(1080,28727),'02':(3200,28727),'03':(5320,28727)})  # w/c 28 Dec
 MONTH.update({'28':'12','29':'12','30':'12','31':'12','01':'01','02':'01','03':'01'})
+YEAR={'01':'27','02':'27','03':'27'}  # 2027 days of w/c 28 Dec
 OFF={'AM':0,'PM':640,'Evening':1280}
 NOTES=json.load(open(sys.argv[1]))
 SC=180/640; SW,SH=250,163; GAP=12
@@ -15,9 +16,9 @@ for d,(x0,ytop) in DAY.items():
   if not any(n['day']==d for n in NOTES) or not os.path.exists(f'{S}/d{d}/links/links.json'): continue
   links=json.load(open(f'{S}/d{d}/links/links.json'))
   for send in ['AM','PM','Evening']:
-    name=f'{send}_Email_{d}_{MONTH.get(d,"10")}_26'
+    name=f'{send}_Email_{d}_{MONTH.get(d,"10")}_{YEAR.get(d,"26")}'
     if name not in links:  # e.g. 'Evening_Email_Thu_17_12_26'
-      alt=[k for k in links if k.startswith(send+'_Email_') and k.endswith((f'{d}_{MONTH.get(d,"10")}_26',f'{d}_{MONTH.get(d,"10")}_26_A')) and 'Test' not in k]
+      alt=[k for k in links if k.startswith(send+'_Email_') and k.endswith((f'{d}_{MONTH.get(d,"10")}_{YEAR.get(d,"26")}',f'{d}_{MONTH.get(d,"10")}_{YEAR.get(d,"26")}_A')) and 'Test' not in k]
       if alt: name=alt[0]
     if name not in links: continue
     ls=links[name]; tot=sum(l['v'] for l in ls)
